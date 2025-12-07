@@ -86,7 +86,7 @@ You need:
 ## **2️⃣ Clone Repository**
 
 ```bash
-git clone https://github.com/<your-username>/rideshare.git
+git clone https://github.com/jineshgandhi79/rideshare.git
 cd rideshare
 ```
 
